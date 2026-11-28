@@ -1,16 +1,30 @@
-## Hi there 👋
+# Qucheng Wang
 
-<!--
-**ANTIbody-2005/ANTIbody-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Undergraduate Student in Bioinformatics**  
+School of Life Sciences, Peking University
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a senior undergraduate student majoring in Bioinformatics at Peking University. My research interests lie at the intersection of computational biology, spatial and single-cell multi-omics, and machine learning.
+
+I am particularly interested in understanding how cells establish, maintain, and change their identities through molecular regulation and interactions with their microenvironment.
+
+## Research Experience
+
+- **Peking University | Zeng Lab** — Imaging-based spatial multi-omics, computational image processing, and spatial analysis of translational regulation in glioblastoma.
+- **Broad Institute | Chen Lab** — Computational modeling of single-cell RNA-to-protein relationships, with a focus on model generalization and zero-shot prediction.
+
+## Research Interests
+
+- Spatial and single-cell multi-omics
+- Gene expression and translational regulation
+- Cell identity and plasticity
+- Machine learning for biological discovery
+
+## Selected Projects
+
+- **[PlotBack](https://github.com/ANTIbody-2005/PlotBack)** — A visualization and quality control tool for examining spatial molecular data alongside fluorescence microscopy images.
+
+## Technical Skills
+
+Python · MATLAB · R · C · Bash · Linux · SLURM
