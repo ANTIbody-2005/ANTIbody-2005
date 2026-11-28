@@ -24,6 +24,7 @@ I am particularly interested in understanding how cells establish, maintain, and
 ## Selected Projects
 
 - **[PlotBack](https://github.com/ANTIbody-2005/PlotBack)** — A visualization and quality control tool for examining spatial molecular data alongside fluorescence microscopy images.
+- **starFinder** *(Private repository)* — A computational decoding pipeline for imaging-based spatial transcriptomics that converts raw fluorescence image stacks into spatially resolved transcript data.
 
 ## Technical Skills
 
