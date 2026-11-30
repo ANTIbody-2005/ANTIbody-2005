@@ -11,8 +11,8 @@ I am particularly interested in understanding how cells establish, maintain, and
 
 ## Research Experience
 
-- **Peking University | Zeng Lab** — Imaging-based spatial multi-omics, computational image processing, and spatial analysis of translational regulation in glioblastoma.
-- **Broad Institute | Chen Lab** — Computational modeling of single-cell RNA-to-protein relationships, with a focus on model generalization and zero-shot prediction.
+- **Peking University | Hu Zeng Lab** — Imaging-based spatial multi-omics, computational image processing, and spatial analysis of translational regulation in glioblastoma.
+- **Broad Institute | Fei Chen Lab** — Computational modeling of single-cell RNA-to-protein relationships, with a focus on model generalization and zero-shot prediction.
 
 ## Research Interests
 
